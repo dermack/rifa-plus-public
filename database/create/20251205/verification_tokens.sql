@@ -1,0 +1,8 @@
+CREATE TABLE verification_tokens (
+  id SERIAL PRIMARY KEY,
+  user_id INTEGER REFERENCES usuarios(id),
+  token TEXT NOT NULL,
+  purpose TEXT NOT NULL, -- CREATE_PASSWORD | RESET_PASSWORD
+  expires_at TIMESTAMP NOT NULL,
+  used BOOLEAN DEFAULT FALSE
+)

@@ -1,0 +1,12 @@
+# Variáveis de ambiente
+.env
+
+*.json
+client_secret_*.json
+
+# Arquivos de upload
+/uploads/*
+!/uploads/.gitkeep
+
+/backend/node_modules
+/node_modules
